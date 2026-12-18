@@ -1,5 +1,11 @@
 # Stress-Strain Curve Analyzer
 
+## Live Demo
+
+[Launch Stress-Strain Curve Analyzer](https://stress-strain-analyzer-2427013.streamlit.app)
+
+
+
 A beginner-friendly Python project that turns tensile-test CSV data into engineering stress-strain curves. It runs locally in your browser (Streamlit), and a simple command-line version is also included.
 
 > **Important:** `data/sample_tensile_test.csv` is **synthetic practice data**. It was invented to show how the app works. It is not real experimental data, and results calculated from it are not real material properties.
