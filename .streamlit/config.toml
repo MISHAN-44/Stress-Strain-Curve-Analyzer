@@ -1,0 +1,46 @@
+[theme]
+baseRadius = "medium"
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 600
+
+[theme.light]
+primaryColor = "#0B7A75"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F3"
+textColor = "#1F2933"
+linkColor = "#0A5C58"
+borderColor = "#B3C2C4"
+
+blueColor = "#0B7A75"
+blueBackgroundColor = "#E3F2F1"
+blueTextColor = "#0A5C58"
+greenColor = "#3F7F2A"
+greenBackgroundColor = "#EAF4E4"
+greenTextColor = "#2D5F1D"
+yellowColor = "#E08A00"
+yellowBackgroundColor = "#FFF3D6"
+yellowTextColor = "#7A4A00"
+redColor = "#B3123F"
+redBackgroundColor = "#FBE9EE"
+redTextColor = "#8A0F31"
+
+[theme.dark]
+primaryColor = "#1A9A93"
+backgroundColor = "#18181B"
+secondaryBackgroundColor = "#202024"
+textColor = "#E8EEEF"
+linkColor = "#5FD0C8"
+borderColor = "#3F3F46"
+
+blueColor = "#4FC7BE"
+blueBackgroundColor = "#12363A"
+blueTextColor = "#8EE3DC"
+greenColor = "#7FC66B"
+greenBackgroundColor = "#1B3022"
+greenTextColor = "#A5DC93"
+yellowColor = "#FFB000"
+yellowBackgroundColor = "#3A2C10"
+yellowTextColor = "#FFCB5C"
+redColor = "#F0647F"
+redBackgroundColor = "#3F1A24"
+redTextColor = "#FF9DB0"
